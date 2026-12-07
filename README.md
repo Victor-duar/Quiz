@@ -6,9 +6,13 @@ pontuacao = 0
 encerrar = False
 
 perguntas = [
+    
     "1) Qual planeta é conhecido como o Planeta Vermelho?",
+    
     "2) Qual é a capital do Brasil?",
+    
     "3) Quantos lados tem um hexágono?",
+    
     "4) Em que continente fica o Egito?"
 ]
 

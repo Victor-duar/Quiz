@@ -60,6 +60,7 @@ for pergunta in perguntas:
     indice = indice + 1
 
 print("\n--- RESULTADO FINAL ---")
+
 print("Pontuação:", pontuacao)
 
 if pontuacao >= 30 and not encerrar:

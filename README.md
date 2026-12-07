@@ -17,6 +17,7 @@ perguntas = [
 ]
 
 respostas_certas = [
+    
     "marte",
     "brasilia",
     "6",

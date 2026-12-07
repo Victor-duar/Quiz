@@ -64,10 +64,13 @@ print("\n--- RESULTADO FINAL ---")
 print("Pontuação:", pontuacao)
 
 if pontuacao >= 30 and not encerrar:
+
     print("Mandou muito bem no quiz geral!")
 elif pontuacao >= 10:
+
     print("Boa pontuação!")
 else:
+
     print("Dá para melhorar na próxima!")
 
 

@@ -2,6 +2,7 @@
 # Quiz in Python 
 
 pontuacao = 0
+
 encerrar = False
 
 perguntas = [
